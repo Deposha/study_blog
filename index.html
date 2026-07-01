@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTalk Blog</title>
+    <link rel="stylesheet" href="css/styles.css">
+  </head>
+  <body>
+    <header class="header">
+      <div class="header__container container">
+        <a class="header__logo" href="index.html" aria-label="YouTalk, главная страница">
+          <img class="header__logo-image" src="assets/icons/logo.svg" alt="YouTalk">
+        </a>
+        <nav class="header__nav" aria-label="Основная навигация">
+          <ul class="header__menu">
+            <li class="header__menu-item"><a class="header__link" href="#">О нас</a></li>
+            <li class="header__menu-item"><a class="header__link" href="#">Тарифы</a></li>
+            <li class="header__menu-item"><a class="header__link" href="#">Для бизнеса</a></li>
+            <li class="header__menu-item"><a class="header__link" href="#">Психологам</a></li>
+            <li class="header__menu-item"><a class="header__link" href="#">Сертификат</a></li>
+            <li class="header__menu-item header__menu-item_has-submenu">
+              <a class="header__link" href="#">Материалы</a>
+            </li>
+            <li class="header__menu-item"><a class="header__link" href="#">FAQ</a></li>
+          </ul>
+        </nav>
+        <button class="header__button button button_secondary" type="button">Подобрать психолога</button>
+        <button class="header__burger" type="button" aria-label="Открыть меню" aria-controls="mobile-menu" aria-expanded="false">
+          <span class="header__burger-line"></span>
+          <span class="header__burger-line"></span>
+          <span class="header__burger-line"></span>
+        </button>
+      </div>
+      <nav class="mobile-menu" id="mobile-menu" aria-label="Мобильная навигация" hidden>
+        <a class="mobile-menu__link" href="#">О нас</a>
+        <a class="mobile-menu__link" href="#">Тарифы</a>
+        <a class="mobile-menu__link" href="#">Для бизнеса</a>
+        <a class="mobile-menu__link" href="#">Психологам</a>
+        <a class="mobile-menu__link" href="#">Материалы</a>
+        <button class="mobile-menu__button button button_secondary" type="button">Подобрать психолога</button>
+      </nav>
+    </header>
+
+    <main class="main">
+      <section class="blog container" aria-labelledby="blog-title">
+        <nav class="breadcrumbs" aria-label="Хлебные крошки">
+          <ol class="breadcrumbs__list">
+            <li class="breadcrumbs__item"><a class="breadcrumbs__link" href="#">Главная</a></li>
+            <li class="breadcrumbs__item" aria-current="page">Блог</li>
+          </ol>
+        </nav>
+
+        <h1 class="blog__title" id="blog-title">Блог</h1>
+
+        <div class="blog__filters" aria-label="Темы статей">
+          <button class="blog__filter blog__filter_active" type="button">
+            <img class="blog__filter-icon" src="assets/icons/smile.svg" alt="" aria-hidden="true">
+            Все
+          </button>
+          <button class="blog__filter" type="button">Самооценка и самопринятие</button>
+          <button class="blog__filter" type="button">
+            <img class="blog__filter-icon" src="assets/icons/unicorn.svg" alt="" aria-hidden="true">
+            Self
+          </button>
+          <button class="blog__filter" type="button">Чувства и эмоции</button>
+          <button class="blog__filter" type="button">Тревога</button>
+          <button class="blog__filter" type="button">Упражнения</button>
+          <button class="blog__filter" type="button">Психология питания</button>
+          <button class="blog__filter" type="button">Насилие</button>
+          <button class="blog__filter" type="button">Личное здоровье</button>
+        </div>
+
+        <section class="blog__articles" aria-label="Статьи блога">
+          <article class="article-card article-card_featured">
+            <a class="article-card__image-link" href="article.html" aria-label="Открыть статью про эмоциональное выгорание">
+              <img class="article-card__image" src="assets/images/blog-01.png" alt="Женщина отдыхает возле окна с чашкой чая">
+            </a>
+            <div class="article-card__tags">
+              <span class="tag">Самооценка</span>
+              <span class="tag">Self</span>
+            </div>
+            <div class="article-card__content">
+              <h2 class="article-card__title">
+                <a class="article-card__title-link" href="article.html">Эмоциональное выгорание: как заметить и помочь себе</a>
+              </h2>
+              <p class="article-card__author">Автор: Лиза Файнтух</p>
+              <p class="article-card__text">Разбираемся, почему усталость не проходит после выходных и какие первые шаги помогают вернуть опору.</p>
+              <time class="article-card__date" datetime="2021-08-21">21.08.2021</time>
+            </div>
+          </article>
+
+          <article class="article-card article-card_featured">
+            <a class="article-card__image-link" href="article.html" aria-label="Открыть статью про разговоры с близкими">
+              <img class="article-card__image" src="assets/images/blog-02.png" alt="Два человека разговаривают за столом">
+            </a>
+            <div class="article-card__tags">
+              <span class="tag">Отношения</span>
+            </div>
+            <div class="article-card__content">
+              <h2 class="article-card__title">
+                <a class="article-card__title-link" href="article.html">Как говорить с близкими о сложных чувствах</a>
+              </h2>
+              <p class="article-card__author">Автор: Екатерина Бельтюкова</p>
+              <p class="article-card__text">Практичный план разговора, который помогает не провалиться в обвинения и услышать друг друга.</p>
+              <time class="article-card__date" datetime="2021-08-11">11.08.2021</time>
+            </div>
+          </article>
+
+          <article class="article-card">
+            <a class="article-card__image-link" href="article.html">
+              <img class="article-card__image" src="assets/images/blog-03.png" alt="Блокнот с планом дня и зеленое растение">
+            </a>
+            <div class="article-card__tags"><span class="tag">Упражнения</span></div>
+            <div class="article-card__content">
+              <h2 class="article-card__title"><a class="article-card__title-link" href="article.html">5 вопросов, которые помогают снизить тревогу</a></h2>
+              <p class="article-card__author">Автор: Юлия Ким</p>
+              <p class="article-card__text">Небольшая техника самоподдержки для моментов, когда мысли начинают ускоряться.</p>
+              <time class="article-card__date" datetime="2021-08-05">05.08.2021</time>
+            </div>
+          </article>
+
+          <article class="article-card">
+            <a class="article-card__image-link" href="article.html">
+              <img class="article-card__image" src="assets/images/blog-04.png" alt="Человек сидит на коврике для йоги">
+            </a>
+            <div class="article-card__tags"><span class="tag">Тревога</span></div>
+            <div class="article-card__content">
+              <h2 class="article-card__title"><a class="article-card__title-link" href="article.html">Почему отдых тоже нужно планировать</a></h2>
+              <p class="article-card__author">Автор: Анна Крымская</p>
+              <p class="article-card__text">Паузы работают лучше, когда они не превращаются в еще один пункт бесконечного списка.</p>
+              <time class="article-card__date" datetime="2021-07-28">28.07.2021</time>
+            </div>
+          </article>
+
+          <article class="article-card">
+            <a class="article-card__image-link" href="article.html">
+              <img class="article-card__image" src="assets/images/blog-05.png" alt="Рабочее место с ноутбуком и заметками">
+            </a>
+            <div class="article-card__tags"><span class="tag">Работа</span></div>
+            <div class="article-card__content">
+              <h2 class="article-card__title"><a class="article-card__title-link" href="article.html">Как не тащить работу в личное время</a></h2>
+              <p class="article-card__author">Автор: Нина Сайко</p>
+              <p class="article-card__text">Границы, ритуалы завершения дня и честный разговор с собственной ответственностью.</p>
+              <time class="article-card__date" datetime="2021-07-20">20.07.2021</time>
+            </div>
+          </article>
+
+          <article class="article-card">
+            <a class="article-card__image-link" href="article.html">
+              <img class="article-card__image" src="assets/images/blog-06.png" alt="Тарелка с фруктами и стакан воды">
+            </a>
+            <div class="article-card__tags"><span class="tag">Психология питания</span></div>
+            <div class="article-card__content">
+              <h2 class="article-card__title"><a class="article-card__title-link" href="article.html">Еда без чувства вины: с чего начать</a></h2>
+              <p class="article-card__author">Автор: Мария Дегтярева</p>
+              <p class="article-card__text">Мягкий взгляд на привычки, сигналы голода и внутреннего критика.</p>
+              <time class="article-card__date" datetime="2021-07-12">12.07.2021</time>
+            </div>
+          </article>
+
+          <article class="article-card">
+            <a class="article-card__image-link" href="article.html">
+              <img class="article-card__image" src="assets/images/blog-07.png" alt="Абстрактная композиция с разноцветными кругами">
+            </a>
+            <div class="article-card__tags"><span class="tag">Чувства</span></div>
+            <div class="article-card__content">
+              <h2 class="article-card__title"><a class="article-card__title-link" href="article.html">Что делать, если сложно злиться</a></h2>
+              <p class="article-card__author">Автор: Ольга Ковалева</p>
+              <p class="article-card__text">Злость может быть полезным сигналом, если научиться замечать ее безопасно.</p>
+              <time class="article-card__date" datetime="2021-07-05">05.07.2021</time>
+            </div>
+          </article>
+
+          <article class="article-card">
+            <a class="article-card__image-link" href="article.html">
+              <img class="article-card__image" src="assets/images/blog-08.png" alt="Кресло психолога и светлая лампа">
+            </a>
+            <div class="article-card__tags"><span class="tag">Терапия</span></div>
+            <div class="article-card__content">
+              <h2 class="article-card__title"><a class="article-card__title-link" href="article.html">Как понять, что психолог вам подходит</a></h2>
+              <p class="article-card__author">Автор: Команда YouTalk</p>
+              <p class="article-card__text">На что смотреть после первых встреч и как говорить о сомнениях.</p>
+              <time class="article-card__date" datetime="2021-06-28">28.06.2021</time>
+            </div>
+          </article>
+        </section>
+
+        <div class="blog__more">
+          <button class="button button_primary" type="button">Ещё</button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer__container container">
+        <nav class="footer__nav" aria-label="Навигация в подвале">
+          <ul class="footer__list">
+            <li><a class="footer__link" href="#">О нас</a></li>
+            <li><a class="footer__link" href="#">Тарифы</a></li>
+            <li><a class="footer__link" href="#">Для бизнеса</a></li>
+            <li><a class="footer__link" href="#">Психологам</a></li>
+            <li><a class="footer__link" href="#">FAQ</a></li>
+          </ul>
+          <ul class="footer__list">
+            <li><a class="footer__link" href="#">Блог</a></li>
+            <li><a class="footer__link" href="#">Вебинары</a></li>
+            <li><a class="footer__link" href="#">Подкаст</a></li>
+            <li><a class="footer__link" href="#">Сертификат</a></li>
+            <li><a class="footer__link" href="#">Контакты</a></li>
+          </ul>
+        </nav>
+
+        <section class="footer__subscribe" aria-labelledby="subscribe-title">
+          <h2 class="footer__title" id="subscribe-title">Одно письмо в неделю со свежими статьями</h2>
+          <form class="footer__form" action="#" method="post">
+            <label class="visually-hidden" for="subscribe-email">Электронная почта</label>
+            <input class="footer__input" id="subscribe-email" type="email" name="email" placeholder="Ваш e-mail" required>
+            <button class="footer__submit" type="submit" aria-label="Подписаться">
+              <img src="assets/icons/send.svg" alt="" aria-hidden="true">
+            </button>
+          </form>
+          <p class="footer__note">Подписываясь, я соглашаюсь на обработку персональных данных.</p>
+        </section>
+
+        <section class="footer__contacts" aria-label="Контакты и социальные сети">
+          <img class="footer__sk" src="assets/icons/sk.svg" alt="Участник test-test">
+          <ul class="footer__socials">
+            <li><a class="footer__social" href="#" aria-label="ВКонтакте"><img src="assets/icons/vk.svg" alt=""></a></li>
+            <li><a class="footer__social" href="#" aria-label="Telegram"><img src="assets/icons/telegram.svg" alt=""></a></li>
+            <li><a class="footer__social" href="#" aria-label="Twitter"><img src="assets/icons/twitter.svg" alt=""></a></li>
+            <li><a class="footer__social" href="#" aria-label="Дзен"><img src="assets/icons/dzen.svg" alt=""></a></li>
+          </ul>
+        </section>
+
+        <div class="footer__bottom">
+          <p class="footer__copyright">©Youtalk, 2018-2022</p>
+          <a class="footer__document" href="#">Юридические документы</a>
+          <a class="footer__document" href="#">Способы оплаты</a>
+        </div>
+      </div>
+    </footer>
+    <script src="js/menu.js"></script>
+  </body>
+</html>

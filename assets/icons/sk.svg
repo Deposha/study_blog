@@ -1,0 +1,7 @@
+<svg width="221" height="50" viewBox="0 0 221 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="221" height="50" rx="8" fill="white"/>
+  <circle cx="25" cy="25" r="14" fill="#16C8BB"/>
+  <path d="M18 25C20 20 28 20 32 25C28 30 20 30 18 25Z" fill="#2963A3"/>
+  <text x="50" y="22" fill="#333333" font-family="Arial, sans-serif" font-size="13" font-weight="700">Участник</text>
+  <text x="50" y="37" fill="#333333" font-family="Arial, sans-serif" font-size="13" font-weight="700">Сколково</text>
+</svg>
